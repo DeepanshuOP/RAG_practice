@@ -1,0 +1,20 @@
+[project]
+name = "rag-clg-data"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langchain-google-genai>=2.1.12",
+    "langchain-pinecone>=0.2.12",
+    "msoffcrypto-tool>=5.4.2",
+    "networkx>=3.5",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "pinecone>=7.3.0",
+    "python-dotenv>=1.1.1",
+    "python-magic>=0.4.27",
+    "unstructured>=0.18.14",
+]
